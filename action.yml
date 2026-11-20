@@ -87,7 +87,7 @@ runs:
           Exercise caution. Use test accounts.
 
     - id: prdetails
-      uses: matrix-org/pr-details-action@15bde5285d7850ba276cc3bd8a03733e3f24622a # v1.3
+      uses: chainguard-actions/matrix-org-pr-details-action@0c308f53f22bb9be2afed4a72832ada6dbfcaf13 # v1.3
       with:
         owner: ${{ inputs.owner }}
         branch: ${{ inputs.branch }}
