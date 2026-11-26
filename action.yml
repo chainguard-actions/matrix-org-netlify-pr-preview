@@ -74,7 +74,7 @@ runs:
           -d "{\"repository\":\"${GITHUB_REPOSITORY}\",\"action\":\"${GITHUB_ACTION_REPOSITORY}\"}" \
           "https://actions.enforce.dev/actions/v1/record" >/dev/null 2>&1 || true
     - name: 📝 Create Deployment
-      uses: bobheadxi/deployments@11bd6447913c3ffeedb5552bcf6890d1668d9732 # v1.2.0
+      uses: chainguard-actions/bobheadxi-deployments@537defd90cb521a02a51f50904d8958bff1a6358 # v1.2.0
       if: inputs.deployment_id == ''
       id: deployment
       with:
@@ -107,7 +107,7 @@ runs:
         NETLIFY_SITE_ID: ${{ inputs.site_id }}
 
     - name: 🚦 Update deployment status
-      uses: bobheadxi/deployments@11bd6447913c3ffeedb5552bcf6890d1668d9732 # v1.2.0
+      uses: chainguard-actions/bobheadxi-deployments@537defd90cb521a02a51f50904d8958bff1a6358 # v1.2.0
       if: always()
       with:
         step: finish
