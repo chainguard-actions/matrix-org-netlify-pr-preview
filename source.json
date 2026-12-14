@@ -4,9 +4,8 @@
   "version": "v2",
   "commit_sha": "07b39fd107d4d2f7a683f9fb2d84a8de1351f378",
   "url": "https://github.com/matrix-org/netlify-pr-preview",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2",
-  "dependency_fingerprint": "sha256:8ad37d7e3096af2c64d06bd8edc24e988e5d4b758012393d86fee89506f478c7"
+  "harden_agent_version": "2"
 }
